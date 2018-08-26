@@ -9,6 +9,7 @@
     "outDir": "./build/",
     "strict": true,
     "declaration": true,
-    "removeComments": true
+    "removeComments": true,
+    "allowSyntheticDefaultImports": true
   }
 }
