@@ -11,7 +11,7 @@
     "start": "parcel index.html"
   },
   "dependencies": {
-    "@react-firebase/firestore": "^0.2.9",
+    "@react-firebase/firestore": "^0.3.0",
     "firebase": "^5.4.1",
     "react": "^16.4.2",
     "react-dom": "^16.4.2"
